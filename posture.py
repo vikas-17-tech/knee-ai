@@ -1,6 +1,8 @@
 import cv2
 import numpy as np
 import mediapipe as mp
+import os
+import tempfile
 from PIL import Image, ImageOps
 
 # Placeholder thresholds (degrees). Confirm with your guide / literature.
@@ -20,7 +22,7 @@ def load_image(file_or_path, max_side=1024):
 
 MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/pose_landmarker/"
              "pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task")
-MODEL_PATH = "pose_landmarker_heavy.task"
+MODEL_PATH = os.path.join(tempfile.gettempdir(), "pose_landmarker_heavy.task")
 
 
 def _landmarks(rgb):
