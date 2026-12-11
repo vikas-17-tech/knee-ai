@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+pose_landmarker_heavy.task
+.env
+venv/
+.venv/
