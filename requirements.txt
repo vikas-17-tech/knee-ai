@@ -1,6 +1,5 @@
 flask
 gunicorn
 mediapipe
-opencv-python
 numpy
 pillow
